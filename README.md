@@ -12,4 +12,10 @@ Please test them with higher order thinking questions/problems that use these co
 
 We will be thankful if you cite us (Steven Halim, Felix Halim, Suhendry Effendy) when you use code in this repo.
 
+Run the existing Python BST/AVL comparison to see how balancing changes tree height while preserving sorted traversal, then watch both trees handle deletions.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/stevenhalim/cpbook-code?entrypoint=ch2/nonlineards/AVL.py)
+
 This license is probably the most suitable: https://opensource.org/licenses/UPL
